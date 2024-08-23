@@ -1,6 +1,6 @@
-## Welcome to the terraform-aws-sso-abac wiki!
+## Welcome
 
-This contains general documentation relating to enabling and configuring ABAC on IAM Identity Center.
+Welcome to the terraform-aws-sso-abac wiki! This wiki contains general documentation relating to enabling and configuring ABAC on IAM Identity Center.
 
 ## Pages
 [1.0 ABAC Policies](https://github.com/HK-Transfield/terraform-aws-sso-abac/wiki/1.0-ABAC-Policies)
